@@ -1,0 +1,588 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000201 /* WakexApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000101 /* WakexApp.swift */; };
+		000000000000000000000202 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000102 /* RootView.swift */; };
+		000000000000000000000203 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000103 /* HomeView.swift */; };
+		000000000000000000000204 /* ChallengeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000104 /* ChallengeView.swift */; };
+		000000000000000000000205 /* WakeChallengeIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000105 /* WakeChallengeIntent.swift */; };
+		000000000000000000000206 /* Rational.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000106 /* Rational.swift */; };
+		000000000000000000000207 /* LinearForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000107 /* LinearForm.swift */; };
+		000000000000000000000208 /* EquationChallenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000108 /* EquationChallenge.swift */; };
+		000000000000000000000209 /* SeededRandomNumberGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000109 /* SeededRandomNumberGenerator.swift */; };
+		00000000000000000000020A /* EquationGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010A /* EquationGenerator.swift */; };
+		00000000000000000000020B /* AnswerParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010B /* AnswerParser.swift */; };
+		00000000000000000000020C /* AlarmRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010C /* AlarmRecord.swift */; };
+		00000000000000000000020D /* ChallengeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010D /* ChallengeSession.swift */; };
+		00000000000000000000020E /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010E /* PersistenceController.swift */; };
+		00000000000000000000020F /* Clock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010F /* Clock.swift */; };
+		000000000000000000000210 /* AlarmScheduling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000110 /* AlarmScheduling.swift */; };
+		000000000000000000000211 /* AlarmKitScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000111 /* AlarmKitScheduler.swift */; };
+		000000000000000000000212 /* WakeChallengeHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000112 /* WakeChallengeHandoff.swift */; };
+		000000000000000000000213 /* ChallengeLifecycleCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000113 /* ChallengeLifecycleCoordinator.swift */; };
+		000000000000000000000214 /* AlarmAuthorizationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000115 /* AlarmAuthorizationCoordinator.swift */; };
+		000000000000000000000221 /* RationalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000121 /* RationalTests.swift */; };
+		000000000000000000000222 /* EquationGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000122 /* EquationGeneratorTests.swift */; };
+		000000000000000000000223 /* AnswerParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000123 /* AnswerParserTests.swift */; };
+		000000000000000000000224 /* WakeChallengeHandoffTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000124 /* WakeChallengeHandoffTests.swift */; };
+		000000000000000000000225 /* AlarmAuthorizationCoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000125 /* AlarmAuthorizationCoordinatorTests.swift */; };
+		000000000000000000000230 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000130 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000802 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000500 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000501;
+			remoteInfo = Wakex;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000101 /* WakexApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakexApp.swift; sourceTree = "<group>"; };
+		000000000000000000000102 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		000000000000000000000103 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		000000000000000000000104 /* ChallengeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeView.swift; sourceTree = "<group>"; };
+		000000000000000000000105 /* WakeChallengeIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeChallengeIntent.swift; sourceTree = "<group>"; };
+		000000000000000000000106 /* Rational.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rational.swift; sourceTree = "<group>"; };
+		000000000000000000000107 /* LinearForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinearForm.swift; sourceTree = "<group>"; };
+		000000000000000000000108 /* EquationChallenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquationChallenge.swift; sourceTree = "<group>"; };
+		000000000000000000000109 /* SeededRandomNumberGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeededRandomNumberGenerator.swift; sourceTree = "<group>"; };
+		00000000000000000000010A /* EquationGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquationGenerator.swift; sourceTree = "<group>"; };
+		00000000000000000000010B /* AnswerParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerParser.swift; sourceTree = "<group>"; };
+		00000000000000000000010C /* AlarmRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmRecord.swift; sourceTree = "<group>"; };
+		00000000000000000000010D /* ChallengeSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeSession.swift; sourceTree = "<group>"; };
+		00000000000000000000010E /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		00000000000000000000010F /* Clock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clock.swift; sourceTree = "<group>"; };
+		000000000000000000000110 /* AlarmScheduling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmScheduling.swift; sourceTree = "<group>"; };
+		000000000000000000000111 /* AlarmKitScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmKitScheduler.swift; sourceTree = "<group>"; };
+		000000000000000000000112 /* WakeChallengeHandoff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeChallengeHandoff.swift; sourceTree = "<group>"; };
+		000000000000000000000113 /* ChallengeLifecycleCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeLifecycleCoordinator.swift; sourceTree = "<group>"; };
+		000000000000000000000114 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000115 /* AlarmAuthorizationCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmAuthorizationCoordinator.swift; sourceTree = "<group>"; };
+		000000000000000000000121 /* RationalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RationalTests.swift; sourceTree = "<group>"; };
+		000000000000000000000122 /* EquationGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquationGeneratorTests.swift; sourceTree = "<group>"; };
+		000000000000000000000123 /* AnswerParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerParserTests.swift; sourceTree = "<group>"; };
+		000000000000000000000124 /* WakeChallengeHandoffTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeChallengeHandoffTests.swift; sourceTree = "<group>"; };
+		000000000000000000000125 /* AlarmAuthorizationCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmAuthorizationCoordinatorTests.swift; sourceTree = "<group>"; };
+		000000000000000000000130 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000131 /* Wakex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Wakex.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000132 /* WakexTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WakexTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000402 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000405 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000301 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000310 /* Wakex */,
+				000000000000000000000320 /* WakexTests */,
+				000000000000000000000302 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000302 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000131 /* Wakex.app */,
+				000000000000000000000132 /* WakexTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000310 /* Wakex */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000311 /* App */,
+				000000000000000000000312 /* Features */,
+				000000000000000000000315 /* Intents */,
+				000000000000000000000316 /* Math */,
+				000000000000000000000317 /* Models */,
+				000000000000000000000318 /* Services */,
+				000000000000000000000319 /* Resources */,
+			);
+			path = Wakex;
+			sourceTree = "<group>";
+		};
+		000000000000000000000311 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000101 /* WakexApp.swift */,
+				000000000000000000000102 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000312 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000313 /* Home */,
+				000000000000000000000314 /* Challenge */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		000000000000000000000313 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000103 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		000000000000000000000314 /* Challenge */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000104 /* ChallengeView.swift */,
+			);
+			path = Challenge;
+			sourceTree = "<group>";
+		};
+		000000000000000000000315 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000105 /* WakeChallengeIntent.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		000000000000000000000316 /* Math */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000106 /* Rational.swift */,
+				000000000000000000000107 /* LinearForm.swift */,
+				000000000000000000000108 /* EquationChallenge.swift */,
+				000000000000000000000109 /* SeededRandomNumberGenerator.swift */,
+				00000000000000000000010A /* EquationGenerator.swift */,
+				00000000000000000000010B /* AnswerParser.swift */,
+			);
+			path = Math;
+			sourceTree = "<group>";
+		};
+		000000000000000000000317 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000010C /* AlarmRecord.swift */,
+				00000000000000000000010D /* ChallengeSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		000000000000000000000318 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000010E /* PersistenceController.swift */,
+				00000000000000000000010F /* Clock.swift */,
+				000000000000000000000110 /* AlarmScheduling.swift */,
+				000000000000000000000111 /* AlarmKitScheduler.swift */,
+				000000000000000000000112 /* WakeChallengeHandoff.swift */,
+				000000000000000000000113 /* ChallengeLifecycleCoordinator.swift */,
+				000000000000000000000115 /* AlarmAuthorizationCoordinator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		000000000000000000000319 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000130 /* Assets.xcassets */,
+				000000000000000000000114 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		000000000000000000000320 /* WakexTests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000121 /* RationalTests.swift */,
+				000000000000000000000122 /* EquationGeneratorTests.swift */,
+				000000000000000000000123 /* AnswerParserTests.swift */,
+				000000000000000000000124 /* WakeChallengeHandoffTests.swift */,
+				000000000000000000000125 /* AlarmAuthorizationCoordinatorTests.swift */,
+			);
+			path = WakexTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000501 /* Wakex */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000711 /* Build configuration list for PBXNativeTarget "Wakex" */;
+			buildPhases = (
+				000000000000000000000401 /* Sources */,
+				000000000000000000000402 /* Frameworks */,
+				000000000000000000000403 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Wakex;
+			productName = Wakex;
+			productReference = 000000000000000000000131 /* Wakex.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000502 /* WakexTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000712 /* Build configuration list for PBXNativeTarget "WakexTests" */;
+			buildPhases = (
+				000000000000000000000404 /* Sources */,
+				000000000000000000000405 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000801 /* PBXTargetDependency */,
+			);
+			name = WakexTests;
+			productName = WakexTests;
+			productReference = 000000000000000000000132 /* WakexTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000500 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					000000000000000000000501 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					000000000000000000000502 = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 000000000000000000000501;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000710 /* Build configuration list for PBXProject "Wakex" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000301;
+			productRefGroup = 000000000000000000000302 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000501 /* Wakex */,
+				000000000000000000000502 /* WakexTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000403 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000230 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000401 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000201 /* WakexApp.swift in Sources */,
+				000000000000000000000202 /* RootView.swift in Sources */,
+				000000000000000000000203 /* HomeView.swift in Sources */,
+				000000000000000000000204 /* ChallengeView.swift in Sources */,
+				000000000000000000000205 /* WakeChallengeIntent.swift in Sources */,
+				000000000000000000000206 /* Rational.swift in Sources */,
+				000000000000000000000207 /* LinearForm.swift in Sources */,
+				000000000000000000000208 /* EquationChallenge.swift in Sources */,
+				000000000000000000000209 /* SeededRandomNumberGenerator.swift in Sources */,
+				00000000000000000000020A /* EquationGenerator.swift in Sources */,
+				00000000000000000000020B /* AnswerParser.swift in Sources */,
+				00000000000000000000020C /* AlarmRecord.swift in Sources */,
+				00000000000000000000020D /* ChallengeSession.swift in Sources */,
+				00000000000000000000020E /* PersistenceController.swift in Sources */,
+				00000000000000000000020F /* Clock.swift in Sources */,
+				000000000000000000000210 /* AlarmScheduling.swift in Sources */,
+				000000000000000000000211 /* AlarmKitScheduler.swift in Sources */,
+				000000000000000000000212 /* WakeChallengeHandoff.swift in Sources */,
+				000000000000000000000213 /* ChallengeLifecycleCoordinator.swift in Sources */,
+				000000000000000000000214 /* AlarmAuthorizationCoordinator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000404 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000221 /* RationalTests.swift in Sources */,
+				000000000000000000000222 /* EquationGeneratorTests.swift in Sources */,
+				000000000000000000000223 /* AnswerParserTests.swift in Sources */,
+				000000000000000000000224 /* WakeChallengeHandoffTests.swift in Sources */,
+				000000000000000000000225 /* AlarmAuthorizationCoordinatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000801 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000501 /* Wakex */;
+			targetProxy = 000000000000000000000802 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000601 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000602 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000611 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Wakex/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zafaralitolibov.wakex;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		000000000000000000000612 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Wakex/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.zafaralitolibov.wakex;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		000000000000000000000621 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zafaralitolibov.wakex.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wakex.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Wakex";
+			};
+			name = Debug;
+		};
+		000000000000000000000622 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zafaralitolibov.wakex.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wakex.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Wakex";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000710 /* Build configuration list for PBXProject "Wakex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000601 /* Debug */,
+				000000000000000000000602 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000711 /* Build configuration list for PBXNativeTarget "Wakex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000611 /* Debug */,
+				000000000000000000000612 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000712 /* Build configuration list for PBXNativeTarget "WakexTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000621 /* Debug */,
+				000000000000000000000622 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000500 /* Project object */;
+}
